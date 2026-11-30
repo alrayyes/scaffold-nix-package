@@ -164,6 +164,13 @@ your own control (a maintainer has to actually merge it), but it's also the
 one that needs no separate infrastructure from you afterward — nixpkgs'
 own release process carries the package from there.
 
+## Checks on Dependabot merges
+
+Dependabot's auto-merge lands pull requests with `GITHUB_TOKEN`, so those heads
+of `main` start no `push` runs. `main-checks.yml` runs hourly and, when `main`'s
+head has no `ci` run, dispatches `ci` and the release workflow on it through
+`scripts/dispatch-main-checks.sh`.
+
 ## Actions event policy
 
 The workflows here use `pull_request_target`. GitHub's default Actions policy
