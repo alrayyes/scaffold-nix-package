@@ -13,6 +13,7 @@ name: release
 on:
   push:
     branches: [main]
+  workflow_dispatch: # main-checks.yml, for heads a GITHUB_TOKEN merge made
 
 permissions:
   contents: read
