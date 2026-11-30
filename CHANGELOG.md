@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.6](https://github.com/alrayyes/scaffold-nix-package/compare/v0.1.5...v0.1.6) (2026-11-30)
+
+
+### Bug Fixes
+
+* **ci:** check main after a Dependabot merge ([#51](https://github.com/alrayyes/scaffold-nix-package/issues/51)) ([89d1d28](https://github.com/alrayyes/scaffold-nix-package/commit/89d1d2897504065044f2a7d6fecfb7b8cabf023e)), closes [#50](https://github.com/alrayyes/scaffold-nix-package/issues/50)
+
 ## [0.1.5](https://github.com/alrayyes/scaffold-nix-package/compare/v0.1.4...v0.1.5) (2026-10-28)
 
 
