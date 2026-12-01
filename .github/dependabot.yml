@@ -8,11 +8,8 @@
 # a floating range drifts silently and there's nothing to raise a pull
 # request about.
 #
-# One pin Dependabot can't see, updated by hand: the ghcr.io/gitleaks/gitleaks
-# image digest in .github/workflows/gitleaks.yml. It doesn't live in an
-# ecosystem Dependabot watches.
-# flake.lock is the same story, with no Nix ecosystem support here either; see
-# README.md for `nix flake update`.
+# One pin Dependabot can't see, updated by hand: flake.lock, with no Nix
+# ecosystem support here; see README.md for `nix flake update`.
 version: 2
 
 updates:
@@ -49,3 +46,22 @@ updates:
       tooling:
         patterns: ["*"]
         update-types: [minor, patch]
+
+  # The stub Dockerfiles that pin the images the hooks and CI run, because
+  # Dependabot reads Dockerfiles and not a script or a workflow's `container:`.
+  # ci: because it changes the pipeline, not what ships.
+  - package-ecosystem: docker
+    directories:
+      - /.github/gitleaks
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: ci
+      include: scope
+    groups:
+      hook-tools:
+        patterns: ["*"]
+        update-types: [minor, patch]
+      hook-tools-major:
+        patterns: ["*"]
+        update-types: [major]

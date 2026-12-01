@@ -14,7 +14,7 @@
 pre-commit:
   jobs:
     - name: gitleaks
-      run: gitleaks git --staged --redact --no-banner
+      run: ./scripts/hook-tool.sh gitleaks git --staged --redact --no-banner
 
     - name: nixpkgs-fmt
       glob: "*.nix"
@@ -58,11 +58,14 @@ commit-msg:
 pre-push:
   parallel: true
   jobs:
+    - name: hook-tool-test
+      run: ./scripts/test-hook-tool.sh
+
     - name: main-checks-dispatch
       run: ./scripts/test-dispatch-main-checks.sh
 
     - name: gitleaks
-      run: gitleaks git --redact --no-banner
+      run: ./scripts/hook-tool.sh gitleaks git --redact --no-banner
 
     # Scoped to *.nix like the pre-commit jobs above: none of these read a
     # path list (flake-check evaluates the whole flake, the other three walk
