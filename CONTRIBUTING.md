@@ -19,7 +19,7 @@ for whoever stamps a project out of it.
   hooks assume that shell.
 - **[Docker](https://docs.docker.com/get-docker/)** for the secret scan. The
   hooks and CI run [gitleaks](https://github.com/gitleaks/gitleaks) from the
-  image `.github/gitleaks/Dockerfile` pins, so nothing else needs installing.
+  image `docker/gitleaks/Dockerfile` pins, so nothing else needs installing.
 
 One command installs the JS-side linters and the git hooks:
 
