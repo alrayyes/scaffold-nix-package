@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.7](https://github.com/alrayyes/scaffold-nix-package/compare/v0.1.6...v0.1.7) (2026-12-04)
+
+
+### Bug Fixes
+
+* **ci:** keep tool image pins outside .github/ ([#60](https://github.com/alrayyes/scaffold-nix-package/issues/60)) ([b887c2d](https://github.com/alrayyes/scaffold-nix-package/commit/b887c2dd84e7dfba83722c51b0372cbded5f8895))
+
 ## [0.1.6](https://github.com/alrayyes/scaffold-nix-package/compare/v0.1.5...v0.1.6) (2026-11-30)
 
 
