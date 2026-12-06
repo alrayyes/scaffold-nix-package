@@ -11,7 +11,7 @@ for whoever stamps a project out of it.
   CI passes the same setting through `cachix/install-nix-action`'s
   `extra_nix_config`, since a fresh Nix install ships both disabled).
 - **[bun](https://bun.sh)** for the tooling that isn't Nix — commitlint,
-  Prettier and markdownlint. There's a `package.json`, but nothing here is
+  Biome and markdownlint. There's a `package.json`, but nothing here is
   JavaScript; it exists only so those tools resolve and stay pinned.
 - **statix, deadnix and nixpkgs-fmt** are not installed globally — run
   `nix develop` (or let direnv load `flake.nix` via a `.envrc` containing
@@ -43,7 +43,7 @@ nix fmt                    # the fixer; nixpkgs-fmt --check . stays the check
 statix check .
 deadnix --fail .
 
-bun run format:check       # prettier --check, add --write to fix
+bun run format:check       # biome format, add --write to fix
 bun run lint:md
 ```
 
