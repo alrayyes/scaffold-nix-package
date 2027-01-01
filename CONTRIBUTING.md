@@ -108,6 +108,6 @@ release that pull request just created.
 
 Dependabot opens dependency pull requests directly (there's no Renovate
 equivalent of "watch, don't decide" here); `dependabot-auto-merge.yml`
-arms auto-merge on the patch/minor ones once the same checks every other
-pull request waits for go green. `flake.lock` is not one of the ecosystems
+arms auto-merge on each one, majors included, and it merges once the checks
+every other pull request waits for go green. `flake.lock` is not one of the ecosystems
 Dependabot watches — see README.md for keeping it current by hand.
