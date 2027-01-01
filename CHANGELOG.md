@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.8](https://github.com/alrayyes/scaffold-nix-package/compare/v0.1.7...v0.1.8) (2027-01-01)
+
+
+### Bug Fixes
+
+* **ci:** merge Dependabot pull requests with RELEASE_TOKEN ([#83](https://github.com/alrayyes/scaffold-nix-package/issues/83)) ([c1fa626](https://github.com/alrayyes/scaffold-nix-package/commit/c1fa62648bfac44a34ceb8ce10d5dffa57c5efe6))
+
 ## [0.1.7](https://github.com/alrayyes/scaffold-nix-package/compare/v0.1.6...v0.1.7) (2026-12-04)
 
 
