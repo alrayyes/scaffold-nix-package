@@ -166,9 +166,10 @@ own release process carries the package from there.
 
 ## Checks on Dependabot merges
 
-Dependabot's auto-merge lands pull requests with `GITHUB_TOKEN`, so those heads
-of `main` start no `push` runs. `main-checks.yml` runs hourly and, when `main`'s
-head has no `ci` run, dispatches `ci` and the release workflow on it through
+Dependabot's auto-merge uses `RELEASE_TOKEN`, so a merge starts the `push`
+runs on `main` itself. `main-checks.yml` is the fallback for a head that a
+`GITHUB_TOKEN` merge made: it runs hourly and, when `main`'s head has no `ci`
+run, dispatches `ci` and the release workflow on it through
 `scripts/dispatch-main-checks.sh`.
 
 ## Actions event policy
